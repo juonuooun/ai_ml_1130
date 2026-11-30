@@ -1,0 +1,13 @@
+video,method,jump_frames(>15cm),max_step_cm,mean_accel_mm,pelvis_travel_x_m,pelvis_height_range_m,ground_penetration_max_cm,contact_float_mean_cm,contact_slide_mm_per_frame,foot_shape_change_max_cm,arm_length_cv_%
+fencing_lunge_01,raw,0,11.254,7.412,0.001,0.001,1.751,15.045,7.91,0.0,7.632
+fencing_lunge_01,provided,0,11.262,7.414,0.001,0.267,0.0,2.281,7.91,1.296,7.632
+fencing_lunge_01,no_CG,0,6.563,1.998,1.217,0.259,0.0,2.287,4.384,0.0,0.0
+fencing_lunge_01,enhanced,0,6.779,3.213,1.217,0.259,0.0,0.796,0.768,3.994,0.0
+high_jump_01,raw,67,74.114,57.734,0.002,0.003,5.783,6.49,31.653,0.0,10.987
+high_jump_01,provided,67,73.45,58.932,0.002,0.899,0.0,1.473,31.653,16.944,10.987
+high_jump_01,no_CG,20,22.033,14.147,0.399,0.626,0.0,1.629,6.026,0.0,0.0
+high_jump_01,enhanced,20,22.033,14.339,0.399,0.626,0.0,1.398,3.55,2.55,0.0
+weightlifting_snatch_01,raw,53,86.466,29.142,0.005,0.002,3.689,24.003,18.178,0.0,21.847
+weightlifting_snatch_01,provided,53,86.466,29.142,0.005,0.649,0.0,2.159,18.178,1.651,21.847
+weightlifting_snatch_01,no_CG,4,22.948,7.013,1.166,0.61,0.0,2.152,5.753,0.0,0.0
+weightlifting_snatch_01,enhanced,4,22.948,7.182,1.166,0.61,0.0,0.663,0.894,3.947,0.0

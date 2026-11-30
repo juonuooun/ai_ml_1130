@@ -1,0 +1,14 @@
+{
+  "pixels_per_meter": 1006.8713349034023,
+  "samples_flagged": 66,
+  "samples_interpolated": 12,
+  "flight_segments": [],
+  "contact_frames_left": 424,
+  "contact_frames_right": 383,
+  "ik_unreachable": 0,
+  "depth_travel_m": 0.21051836313199584,
+  "camera_max_offset_px": [
+    1006.4,
+    133.4
+  ]
+}

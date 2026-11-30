@@ -1,0 +1,10 @@
+video,smoothing,jump_frames(>15cm),max_step_cm,mean_accel_mm,pelvis_travel_x_m,pelvis_height_range_m,ground_penetration_max_cm,contact_float_mean_cm,contact_slide_mm_per_frame,foot_shape_change_max_cm,arm_length_cv_%
+fencing_lunge_01,none,0,11.971,7.222,1.214,0.264,0.0,0.793,0.826,3.892,0.0
+fencing_lunge_01,moving_average,0,6.779,3.213,1.217,0.259,0.0,0.796,0.768,3.994,0.0
+fencing_lunge_01,savgol,0,7.701,3.909,1.217,0.259,0.0,0.793,0.837,3.961,0.0
+high_jump_01,none,58,42.174,47.851,0.414,0.697,0.0,1.318,7.799,2.747,0.0
+high_jump_01,moving_average,20,22.033,14.339,0.399,0.626,0.0,1.398,3.55,2.55,0.0
+high_jump_01,savgol,33,30.894,21.686,0.411,0.711,0.0,1.422,4.181,2.875,0.0
+weightlifting_snatch_01,none,57,87.658,28.318,1.183,0.649,0.0,0.785,3.013,4.0,0.0
+weightlifting_snatch_01,moving_average,4,22.948,7.182,1.166,0.61,0.0,0.663,0.894,3.947,0.0
+weightlifting_snatch_01,savgol,12,31.14,10.952,1.182,0.638,0.0,0.697,1.794,3.971,0.0
