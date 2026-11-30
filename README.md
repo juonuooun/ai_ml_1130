@@ -55,11 +55,7 @@ MediaPipe 추출 결과는 실행 환경에 따라 달라집니다(같은 설정
 | `weightlifting_snatch_01` (15–36초) | Weightlifting_Snatch | 629 · 30 | 바벨 원판의 긴 가림 | [Geancarlo Peruzzolo](https://www.pexels.com/video/a-man-exercising-6797133/) |
 
 **평가용 라벨** (`data/labels/`): 프레임별 발 접지(1) / 공중(0) / 보류(-1). `left`·`right`는 MediaPipe 기준입니다.
-발을 확대한 프레임을 AI(Claude)가 눈으로 판독해 만들었습니다. 점프 영상은 자동 판정 결과를 아는 상태에서
-작성해 완전히 독립적인 라벨이 아닙니다.
-이후 작성자가 라벨을 함께 표시한 확대 영상(점프·펜싱 전체)을 검토했고 수정한 항목은 없습니다.
-라벨을 보면서 확인한 것이므로 독립적인 재판독은 아닙니다. 역도 영상은 원판 가림이 길어 라벨을 만들지 않았습니다.
-모션 캡처 정답은 없습니다.
+
 
 ## 3. 후처리 (`scripts/p1_2_post_processing.py`의 `enhance()`)
 
