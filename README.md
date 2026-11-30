@@ -55,6 +55,7 @@ MediaPipe 추출 결과는 실행 환경에 따라 달라집니다(같은 설정
 | `weightlifting_snatch_01` (15–36초) | Weightlifting_Snatch | 629 · 30 | 바벨 원판의 긴 가림 | [Geancarlo Peruzzolo](https://www.pexels.com/video/a-man-exercising-6797133/) |
 
 **평가용 라벨** (`data/labels/`): 프레임별 발 접지(1) / 공중(0) / 보류(-1). `left`·`right`는 MediaPipe 기준입니다.
+라벨은 AI로 발 확대 프레임을 판독해 작성한 후에 그 내용을 직접 확인했습니다 . 점프는 자동 판정 결과를 아는 상태에서 작성. (역도는 원판 가림으로 제외. 모션 캡처 정답 없음)
 
 
 ## 3. 후처리 (`scripts/p1_2_post_processing.py`의 `enhance()`)
