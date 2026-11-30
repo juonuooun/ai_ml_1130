@@ -122,7 +122,7 @@ MediaPipe 추출 결과는 실행 환경에 따라 달라집니다(같은 설정
 | `utils/viser_test.py` | 수업 제공 Viser 도구 |
 | `data/` | 관절 데이터, 처리 결과(npy·csv), 카메라 이동값, 판독 라벨, 영상 출처 |
 | `experiments/` | 실험·그림 코드, 결과 CSV, 그림 |
-| `outputs/` | 비교 영상, Viser 화면 |
+| `outputs/` | 비교 영상(`compare/`), Viser 화면(`viser/`), Unity 비교(`unity/`) |
 | `unity/` | Unity 비교 캡처 스크립트, smoothing 체크박스를 추가한 `BlazePoseDataFile.cs` |
 | `report/` | 보고서(PPT) |
 
@@ -130,3 +130,8 @@ Unity 시각화는 수업 Unity 프로젝트(6000.6.8f1)에 `unity/MotionCompare
 `unity/BlazePoseDataFile.cs`를 `Assets/Scripts/MotionDataFile/`에 넣고 메뉴 `Tools → Motion Compare Capture`를 실행합니다.
 스크립트는 Unity 프로젝트 기준 `../../AI_ML_Python_Final/final_project/data/processed`의 CSV를 읽으므로,
 폴더 구조가 다르면 `dataDir` 경로를 바꿔야 합니다.
+
+![Unity: 원본 / 제공 코드 / 개선, 점프 45프레임](outputs/unity/high_jump_01_unity_f0045.png)
+
+`outputs/unity/`는 위 스크립트의 결과에 칸 이름을 넣고 영상을 1920×480으로 줄인 것입니다.
+캐릭터의 다리 길이가 선수와 달라 발이 바닥에 묻히거나 뜨는 장면이 있으므로, Unity의 발 높이는 정확도 지표로 쓰지 않습니다.
